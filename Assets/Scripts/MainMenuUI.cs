@@ -16,13 +16,24 @@ public class MainMenuUI : MonoBehaviour
     [Header("Buttons")] 
     public GameObject firstSelectedControlsButton;
     public GameObject firstSelectedMainButton;
+    
+    private bool controlsActive = false;
 
     private void Start()
     {
         EventSystem.current.SetSelectedGameObject(firstSelectedMainButton);
     }
+    
+    public void OnCancel()
+    {
+        if (controlsActive)
+        {
+            EventSystem.current.SetSelectedGameObject(firstSelectedMainButton);
+            controlsPanel.DOAnchorPos(closedPos.anchoredPosition, animationSpeed);
+            controlsActive = false;
+        }
+    }
 
-    private bool controlsActive = false;
     
     public void Play()
     {

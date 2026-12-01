@@ -1,3 +1,4 @@
+using DG.Tweening;
 using UnityEngine;
 
 public class MoveState : PlayerBaseState
@@ -15,10 +16,12 @@ public class MoveState : PlayerBaseState
     {
         base.DefaultStateExitCheck();
     }
-
+ 
     public override void FixedUpdate()
     {
         Vector2 newPos = new Vector2(player.transform.position.x + Mathf.Sign(player.input.move) * player.moveSpeed * Time.deltaTime, player.transform.position.y) ;
+
+        //player.rb.DOMoveX(newPos.x, player.moveSpeed);
         
         player.rb.MovePosition(newPos);
     }

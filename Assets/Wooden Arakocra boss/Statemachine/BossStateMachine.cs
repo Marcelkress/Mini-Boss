@@ -26,6 +26,7 @@ public class BossStateMachine : MonoBehaviour
     [Range(0f, 1f)]public float chainAttackChance = 0.5f;
 
     [HideInInspector] public float timeUntilNextAttack;
+    [HideInInspector] public bool facingLeft;
     
     public BossBaseState currentState;
     private float idleTimer;

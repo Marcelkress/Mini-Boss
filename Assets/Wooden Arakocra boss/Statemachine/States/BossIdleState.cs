@@ -37,11 +37,19 @@ public class BossIdleState : BossBaseState
     {
         if (Mathf.Sign(boss.transform.position.x - boss.player.transform.position.x) > 0)
         {
-            boss.sprite.flipX = true;
+            if (!boss.facingLeft)
+            {
+                boss.transform.localScale = new Vector3(boss.transform.localScale.x * -1, boss.transform.localScale.y);
+                boss.facingLeft = true;
+            }
         }
-        else
+        else if (Mathf.Sign(boss.transform.position.x - boss.player.transform.position.x) < 0)
         {
-            boss.sprite.flipX = false;
+            if (boss.facingLeft)
+            {
+                boss.transform.localScale = new Vector3(boss.transform.localScale.x * -1, boss.transform.localScale.y);
+                boss.facingLeft = false;
+            }
         }
     }
 
