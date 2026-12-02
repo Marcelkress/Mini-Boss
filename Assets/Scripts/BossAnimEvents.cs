@@ -14,7 +14,6 @@ public class BossAnimEvents : MonoBehaviour
         {
             if(col.TryGetComponent(out PlayerHealth pl))
             {
-                Debug.Log("Here");
                 pl.TakeDamage(damage);
             }
         }

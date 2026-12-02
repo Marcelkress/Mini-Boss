@@ -18,7 +18,7 @@ public class RetryUI : MonoBehaviour
     public void EnableRetryUI()
     {
         deathPanel.DOAnchorPos(targetPosition.anchoredPosition, animationSpeed);
-        playerInput.SwitchCurrentActionMap("UI action map");
+        playerInput.SwitchCurrentActionMap("UI");
         EventSystem.current.SetSelectedGameObject(selectedButton);
     }
 
