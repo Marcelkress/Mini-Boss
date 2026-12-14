@@ -1,4 +1,11 @@
-**Programming for designers project**
+**Marcel Kress - Programming for designers project**
+
+GAME NAME is a very short game where you play as a knight who has to defeat a monster. It is a simple mini bossfight inspired by souls-likes and 2D action games.
+
+Controls:
+Keyboard / Controller
+- Move: AD / D-pad, L stick
+- Heal: 
 
 **Assets:**
 
