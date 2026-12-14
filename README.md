@@ -1,16 +1,28 @@
 **Marcel Kress - Programming for designers project**
 
-GAME NAME is a very short game where you play as a knight who has to defeat a monster. It is a simple mini bossfight inspired by souls-likes and 2D action games.
+Anzu is a very short game where you play as a knight who has to defeat a monster. It is a simple mini bossfight inspired by souls-likes and 2D action games.
 
 Controls:
 Keyboard / Controller
 - Move: AD / D-pad, L stick
-- Heal: 
+- Heal: F / East button
+- Dodge: Space, shift / West button
+- Light attack: RMB / R1
+- Heavy attack: LMB / R2
+- Special attack: E / L2
+
+**Tutorials and plugins**
+- Dotween for animating UI: https://dotween.demigiant.com/documentation.php
+- State machine code template from lectures
+- 
 
 **Assets:**
+- Boss: https://assetstore.unity.com/packages/2d/characters/wooden-arakocra-313865
+- Player: https://assetstore.unity.com/packages/2d/characters/free-2d-pixel-art-black-knight-pack-391858
+- Environment: https://assetstore.unity.com/packages/2d/environments/pixel-dark-forest-136825
+- UI: https://assetstore.unity.com/packages/2d/gui/icons/2d-simple-ui-pack-218050
+- Sounds: https://assetstore.unity.com/packages/audio/sound-fx/small-sound-kit-300582
 
-Boss: https://assetstore.unity.com/packages/2d/characters/wooden-arakocra-313865
-
-Player: https://assetstore.unity.com/packages/2d/characters/free-2d-pixel-art-black-knight-pack-391858
-
-Environment: https://assetstore.unity.com/packages/2d/environments/pixel-dark-forest-136825
+**What I didn't make**
+- Dotween scripts
+- Visual assets
