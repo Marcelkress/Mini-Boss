@@ -2,7 +2,7 @@
 
 Anzu is a very short game where you play as a knight who has to defeat a monster. It is a simple mini bossfight inspired by souls-likes and 2D action games.
 
-Controls:
+**Controls:**
 Keyboard / Controller
 - Move: AD / D-pad, L stick
 - Heal: F / East button
@@ -10,6 +10,10 @@ Keyboard / Controller
 - Light attack: RMB / R1
 - Heavy attack: LMB / R2
 - Special attack: E / L2
+
+**Scripts**
+All the scripts I wrote can be found in the "Assets/Scripts/" folder. 
+I spent a lot of time on the Player's state machine to get it working how I wanted to it feels good to play.
 
 **Tutorials and plugins**
 - Dotween for animating UI: https://dotween.demigiant.com/documentation.php
