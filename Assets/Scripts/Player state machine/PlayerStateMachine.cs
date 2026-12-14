@@ -24,7 +24,6 @@ public class PlayerStateMachine : MonoBehaviour
 
     [Header("Attack")] 
     public float endOfAttackInputBuffer;
-    public int lightAttackDamage, heavyAttackDamage, specialAttackDamage;
     
     [Header("Animation state names")] 
     public string idleAnim;

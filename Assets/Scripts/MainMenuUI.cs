@@ -48,6 +48,11 @@ public class MainMenuUI : MonoBehaviour
     
     public void Play()
     {
+        Invoke(nameof(LoadPlayScene), 0.1f);
+    }
+
+    private void LoadPlayScene()
+    {
         SceneManager.LoadScene(playSceneName);
     }
 
@@ -79,6 +84,7 @@ public class MainMenuUI : MonoBehaviour
             EventSystem.current.SetSelectedGameObject(firstSelectedAfterControlsButton);
             controlsPanel.DOAnchorPos(closedPos.anchoredPosition, animationSpeed);
             controlsActive = false;
+            PlayPressClip();
         }
     }
     
@@ -87,5 +93,9 @@ public class MainMenuUI : MonoBehaviour
         if (value.Get<Vector2>() != Vector2.zero)
             source.PlayOneShot(navigateClip);
     }
-    
+
+    public void PlayPressClip()
+    {
+        source.PlayOneShot(pressClip);
+    }
 }

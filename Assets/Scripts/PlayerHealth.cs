@@ -4,6 +4,9 @@ using UnityEngine.UI;
 
 public class PlayerHealth : MonoBehaviour
 {
+    public PlayerStateMachine player;
+    public bool isInvincible;
+    
     [Header("Health")]
     public int maxHealth;
     public int currentHealth;
@@ -16,16 +19,20 @@ public class PlayerHealth : MonoBehaviour
     public float sliderDuration = 0.5f;
     public GameObject[] flaskElements;
     public RetryUI retryUI;
+
+    [Header("Sounds")] 
+    public AudioClip healClip;
+    public AudioClip healFailClip, takeHitClip, deathClip;
     
     private int healFlasksLeft;
-    public PlayerStateMachine player;
-    public bool isInvincible;
+    private AudioSource source;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         isDead = false;  
         player = GetComponent<PlayerStateMachine>();
+        source = GetComponent<AudioSource>();
         healFlasksLeft = healFlaskAmount;
         currentHealth = maxHealth;
         healthSlider.maxValue = maxHealth;
@@ -37,6 +44,7 @@ public class PlayerHealth : MonoBehaviour
         if (healFlasksLeft > 0)
             return true;
 
+        source.PlayOneShot(healFailClip);
         return false;
     }
 
@@ -44,6 +52,7 @@ public class PlayerHealth : MonoBehaviour
     {
         currentHealth += healAmount;
         healFlasksLeft--;
+        source.PlayOneShot(healClip);
 
         if (currentHealth > maxHealth)
             currentHealth = maxHealth;
@@ -61,9 +70,11 @@ public class PlayerHealth : MonoBehaviour
         
         currentHealth -= damage;
         UpdateUI();
+        source.PlayOneShot(takeHitClip);
         
         if (currentHealth <= 0)
         {
+            source.PlayOneShot(deathClip);
             isDead = true;
             retryUI.EnableRetryUI();
         }

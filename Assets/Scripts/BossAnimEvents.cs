@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class BossAnimEvents : MonoBehaviour
@@ -5,7 +6,15 @@ public class BossAnimEvents : MonoBehaviour
     public Transform attackOriginPoint;
     public float attackRadius;
     public LayerMask playerLayer;
-    
+    public AudioClip attackClip;
+
+    private AudioSource source;
+
+    private void Start()
+    {
+        source = GetComponent<AudioSource>();
+    }
+
     public void Attack(int damage)
     {
         Collider2D col = Physics2D.OverlapCircle(attackOriginPoint.position, attackRadius, playerLayer);
@@ -15,6 +24,7 @@ public class BossAnimEvents : MonoBehaviour
             if(col.TryGetComponent(out PlayerHealth pl))
             {
                 pl.TakeDamage(damage);
+                source.PlayOneShot(attackClip);
             }
         }
     }
