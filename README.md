@@ -12,13 +12,13 @@ Keyboard / Controller
 - Special attack: E / L2
 
 **Scripts**
+
 All the scripts I wrote can be found in the "Assets/Scripts/" folder. 
 I spent a lot of time on the Player's state machine to get it working how I wanted to it feels good to play.
 
 **Tutorials and plugins**
 - Dotween for animating UI: https://dotween.demigiant.com/documentation.php
 - State machine code template from lectures
-- 
 
 **Assets:**
 - Boss: https://assetstore.unity.com/packages/2d/characters/wooden-arakocra-313865
