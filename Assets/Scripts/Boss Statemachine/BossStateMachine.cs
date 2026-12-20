@@ -7,7 +7,8 @@ public class BossStateMachine : MonoBehaviour
     [Header("References")] 
     public Animator animator;
     public PlayerStateMachine player;
-    public SpriteRenderer sprite;
+    public Transform deadGoToPos;
+    public float deadLeaveSpeed = 2f;
     
     [Header("Animation state names")] 
     public string idleAnim;

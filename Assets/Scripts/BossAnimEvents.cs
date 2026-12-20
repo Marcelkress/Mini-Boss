@@ -6,7 +6,7 @@ public class BossAnimEvents : MonoBehaviour
     public Transform attackOriginPoint;
     public float attackRadius;
     public LayerMask playerLayer;
-    public AudioClip attackClip;
+    public AudioClip attackClip, missClip;
 
     private AudioSource source;
 
@@ -26,6 +26,10 @@ public class BossAnimEvents : MonoBehaviour
                 pl.TakeDamage(damage);
                 source.PlayOneShot(attackClip);
             }
+        }
+        else
+        {
+            source.PlayOneShot(missClip);
         }
     }
     

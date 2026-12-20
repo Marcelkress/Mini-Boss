@@ -239,7 +239,7 @@
                 {
                     "name": "",
                     "id": "a0a49dfc-5a39-4adb-9e57-910b3d3329b3",
-                    "path": "<Mouse>/leftButton",
+                    "path": "<Keyboard>/n",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -261,7 +261,7 @@
                 {
                     "name": "",
                     "id": "bb9ed0c4-0d8a-49e6-a096-4d491735ff97",
-                    "path": "<Mouse>/rightButton",
+                    "path": "<Keyboard>/m",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -294,7 +294,7 @@
                 {
                     "name": "",
                     "id": "1fb8affc-5125-420b-966b-b65d65226e2c",
-                    "path": "<Keyboard>/f",
+                    "path": "<Keyboard>/e",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -327,7 +327,7 @@
                 {
                     "name": "",
                     "id": "3c3d1a89-f8d2-45e7-9787-a66970e0e226",
-                    "path": "<Keyboard>/e",
+                    "path": "<Keyboard>/b",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

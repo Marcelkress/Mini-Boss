@@ -18,7 +18,7 @@ public class PlayerHealth : MonoBehaviour
     public Slider healthSlider;
     public float sliderDuration = 0.5f;
     public GameObject[] flaskElements;
-    public RetryUI retryUI;
+    public PlayUIManager playUIManager;
 
     [Header("Sounds")] 
     public AudioClip healClip;
@@ -76,7 +76,7 @@ public class PlayerHealth : MonoBehaviour
         {
             source.PlayOneShot(deathClip);
             isDead = true;
-            retryUI.EnableRetryUI();
+            playUIManager.EnableRetryUI();
         }
     }
 

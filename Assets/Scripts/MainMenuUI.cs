@@ -34,15 +34,11 @@ public class MainMenuUI : MonoBehaviour
         input = GetComponent<PlayerInput>();
         input.SwitchCurrentActionMap("UI");
         
-        var module = EventSystem.current.GetComponent<InputSystemUIInputModule>();
-        var move = module.move.action;
-        Debug.Log($"Module move enabled: {move.enabled}, asset: {move.actionMap.asset.GetInstanceID()}, PlayerInput asset: {input.actions.GetInstanceID()}");
-        
-        move.started   += ctx => Debug.Log("started "   + ctx.ReadValue<Vector2>());
-        move.performed += ctx => Debug.Log("performed " + ctx.ReadValue<Vector2>());
-        move.canceled  += ctx => Debug.Log("canceled "  + ctx.ReadValue<Vector2>());
-        
         source = GetComponent<AudioSource>();
+        
+        var uiModule = EventSystem.current.GetComponent<InputSystemUIInputModule>(); 
+        uiModule.actionsAsset = input.actions;
+        
         EventSystem.current.SetSelectedGameObject(firstSelectedMainButton);
     }
     
