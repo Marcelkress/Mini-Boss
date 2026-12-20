@@ -9,7 +9,9 @@ using UnityEngine.SceneManagement;
 public class MainMenuUI : MonoBehaviour
 {
     public string playSceneName;
+    public RectTransform lPanel, lPanelTarget;
 
+    
     [Header("controls panel")] 
     public float animationSpeed;
     public RectTransform controlsPanel;
@@ -22,8 +24,8 @@ public class MainMenuUI : MonoBehaviour
     [Header("Audio")] 
     public AudioClip navigateClip;
     public AudioClip pressClip;
-
-    [Header("Input")] 
+    
+    
     
     private AudioSource source;
     private bool controlsActive = false;
@@ -54,7 +56,8 @@ public class MainMenuUI : MonoBehaviour
 
     public void Quit()
     {
-        Application.Quit();
+        lPanel.DOAnchorPos(lPanelTarget.anchoredPosition, animationSpeed);
+        input.enabled = false;
     }
 
     public void ToggleControls()

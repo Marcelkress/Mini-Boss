@@ -14,6 +14,7 @@ public class PlayUIManager : MonoBehaviour
     [Header("UI references")] 
     public RectTransform deathPanel;
     public RectTransform winPanel;
+    public GameObject notAwardedText;
     public RectTransform targetPosition;
     public float animationSpeed = 0.5f;
     public GameObject selectedButtonDeath, selectedButtonWin;
@@ -32,6 +33,7 @@ public class PlayUIManager : MonoBehaviour
         // Use the exact instance the PlayerInput is using
         uiModule.actionsAsset = playerInput.actions;
         
+        notAwardedText.SetActive(false);
     }
 
     public void EnableRetryUI()
@@ -46,6 +48,11 @@ public class PlayUIManager : MonoBehaviour
         winPanel.DOAnchorPos(targetPosition.anchoredPosition, animationSpeed);
         playerInput.SwitchCurrentActionMap("UI");
         EventSystem.current.SetSelectedGameObject(selectedButtonWin);
+
+        if (GlobalSettings.instance.lowBossHealth == true)
+        {
+            notAwardedText.SetActive(true);
+        }
     }
     
     public void Retry()
