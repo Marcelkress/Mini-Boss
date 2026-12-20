@@ -13,7 +13,7 @@ Keyboard / Controller
 - Heavy attack: M / R2
 - Special attack: B / L2
 
-** Itch.io **
+**Itch.io**
 
 https://marcelkress.itch.io/boss
 
