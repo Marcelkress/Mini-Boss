@@ -2,6 +2,8 @@
 
 The Casual Filter is a very short game where you play as a knight who has to defeat a monster. It is a simple mini bossfight inspired by souls-likes and 2D action games.
 
+Go to "MainMenu" Scene in "Assets/Scenes" folder and play from there please.
+
 **Controls:**
 Keyboard / Controller
 - Move: AD / D-pad, L stick
@@ -10,6 +12,10 @@ Keyboard / Controller
 - Light attack: N / R1
 - Heavy attack: M / R2
 - Special attack: B / L2
+
+** Itch.io **
+
+https://marcelkress.itch.io/boss
 
 **Scripts**
 
